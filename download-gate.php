@@ -1,0 +1,1 @@
+<?php require 'functions.php';$id=(int)($_GET['id']??0);$did=(int)($_GET['did']??0);$s=db()->prepare('SELECT target_url FROM downloads WHERE id=? AND media_id=?');$s->execute([$did,$id]);$url=$s->fetchColumn();if(!$url||!filter_var($url,FILTER_VALIDATE_URL))exit('Download link not configured');header('Location: '.$url, true, 302);exit;

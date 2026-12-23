@@ -1,0 +1,1 @@
+<?php require 'functions.php';$id=(int)($_GET['id']??0);$s=db()->prepare('SELECT play_url FROM media WHERE id=? AND active=1');$s->execute([$id]);$url=$s->fetchColumn();if(!$url||!filter_var($url,FILTER_VALIDATE_URL))exit('Admin has not set an ad destination.');$_SESSION['unlock_pending'][$id]=time();header('Location: '.$url, true, 302);exit;
