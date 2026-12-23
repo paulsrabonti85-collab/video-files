@@ -1,18 +1,28 @@
-[30-Oct-2026 19:51:52 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'YOUR_CPANEL_DATABASE_USER'@'localhost' (using password: YES) in /home/dainikt1/public_html/functions.php:3
-Stack trace:
-#0 /home/dainikt1/public_html/functions.php(3): PDO->__construct('mysql:host=loca...', 'YOUR_CPANEL_DAT...', Object(SensitiveParameterValue), Array)
-#1 /home/dainikt1/public_html/index.php(1): db()
-#2 {main}
-  thrown in /home/dainikt1/public_html/functions.php on line 3
-[30-Oct-2026 19:53:51 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'active' in 'WHERE' in /home/dainikt1/public_html/index.php:1
-Stack trace:
-#0 /home/dainikt1/public_html/index.php(1): PDO->query('SELECT * FROM m...')
-#1 {main}
-  thrown in /home/dainikt1/public_html/index.php on line 1
-[30-Oct-2026 22:12:51 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function mobile_nav() in /home/dainikt1/public_html/index.php:32
+[02-Nov-2026 18:03:27 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function ensure_v2_tables() in /home/dainikt1/public_html/admin/index.php:242
 Stack trace:
 #0 {main}
-  thrown in /home/dainikt1/public_html/index.php on line 32
-[31-Oct-2026 21:18:55 Asia/Kolkata] PHP Warning:  Undefined variable $validTelegramJoinUrl in /home/dainikt1/public_html/post.php on line 28
-[01-Nov-2026 18:12:59 Asia/Kolkata] PHP Warning:  Undefined variable $validTelegramJoinUrl in /home/dainikt1/public_html/post.php on line 28
-[01-Nov-2026 19:16:28 Asia/Kolkata] PHP Warning:  Undefined variable $validTelegramJoinUrl in /home/dainikt1/public_html/post.php on line 30
+  thrown in /home/dainikt1/public_html/admin/index.php on line 242
+[02-Nov-2026 18:03:30 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function ensure_v2_tables() in /home/dainikt1/public_html/admin/index.php:242
+Stack trace:
+#0 {main}
+  thrown in /home/dainikt1/public_html/admin/index.php on line 242
+[02-Nov-2026 18:03:31 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function ensure_v2_tables() in /home/dainikt1/public_html/admin/index.php:242
+Stack trace:
+#0 {main}
+  thrown in /home/dainikt1/public_html/admin/index.php on line 242
+[02-Nov-2026 18:03:39 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function ensure_v2_tables() in /home/dainikt1/public_html/admin/index.php:242
+Stack trace:
+#0 {main}
+  thrown in /home/dainikt1/public_html/admin/index.php on line 242
+[02-Nov-2026 18:03:44 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function ensure_v2_tables() in /home/dainikt1/public_html/admin/index.php:242
+Stack trace:
+#0 {main}
+  thrown in /home/dainikt1/public_html/admin/index.php on line 242
+[02-Nov-2026 18:03:49 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function ensure_v2_tables() in /home/dainikt1/public_html/admin/index.php:242
+Stack trace:
+#0 {main}
+  thrown in /home/dainikt1/public_html/admin/index.php on line 242
+[02-Nov-2026 18:04:10 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function ensure_v2_tables() in /home/dainikt1/public_html/admin/index.php:242
+Stack trace:
+#0 {main}
+  thrown in /home/dainikt1/public_html/admin/index.php on line 242
